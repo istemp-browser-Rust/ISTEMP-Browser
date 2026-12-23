@@ -10,8 +10,8 @@ A light, tidy Windows browser built with Rust and Microsoft Edge WebView2.
 
 ## [⬇ Download the latest version](../../releases/latest)
 
-- **ISTEMP-Browser-Rust-Setup-0.21.0.exe**: the installer. No administrator account needed.
-- **ISTEMP-Browser-Rust-0.21.0-Windows.zip**: the portable copy. Extract it, then open `ISTEMP Browser.exe`.
+- **ISTEMP-Browser-Rust-Setup-0.22.0.exe**: the installer. No administrator account needed.
+- **ISTEMP-Browser-Rust-0.22.0-Windows.zip**: the portable copy. Extract it, then open `ISTEMP Browser.exe`.
 
 For Windows 10 and 11 (64-bit). It needs the Microsoft Edge WebView2 Runtime, which Windows 11 already includes.
 
